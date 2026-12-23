@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#fff8ee">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>老吴的猫 · 更新站</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;color:#483122;background:radial-gradient(ellipse at top left,#ffe5c5,transparent 60%),#fff9ee;font:16px/1.8 "Microsoft YaHei","PingFang SC",sans-serif}
+main{min-width:0;max-width:555px;width:100%;padding:clamp(22px,6vw,46px);border:1px solid #f3ddbf;border-radius:32px;box-shadow:0 18px 55px #98501915;background:#fffdfa}
+header{display:flex;align-items:center;gap:18px}svg{width:84px;max-width:26%;height:auto}h1,p{margin:0}h1{font-size:clamp(25px,6vw,32px);line-height:1.25}small{color:#835942;font-size:14px}
+section{margin:28px 0 22px;padding:18px 20px;background:#fff2dc;border-radius:17px}section[data-ok]{background:#edf6e9;color:#2b5e45}section p{font-size:14px;margin-top:4px}footer{font-size:13px;color:#795f4f;margin-top:18px}a{color:inherit;text-underline-offset:4px}
+.get{display:block;text-decoration:none;background:#15493f;color:#fff;text-align:center;font-weight:700;border-radius:14px;padding:13px 4px;margin:19px 0 9px}.get:hover,.get:focus-visible{background:#176554}.get:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #ed923e;outline-offset:3px}#meta{font-size:13px;text-align:center;color:#715846}summary{cursor:pointer}code{overflow-wrap:anywhere;font:12px/1.5 Consolas,monospace}#detail{white-space:pre-line;overflow-wrap:anywhere}#state{overflow-wrap:anywhere}details{margin-top:6px}footer{border-top:1px solid #f3ddbf;padding-top:15px} @media(max-width:460px){body{padding:12px;font-size:14px}main{padding:22px}section{margin:20px 0 17px;padding:13px 15px}}
+</style>
+<main>
+  <header>
+    <svg viewBox="0 0 96 96" aria-hidden="true">
+      <circle cx="48" cy="48" r="47" fill="#ffe6bd"/>
+      <g stroke="#603b29" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M15 49 14 21Q14 15 20 18L38 29Q48 26 58 29L76 18Q82 15 82 21L81 49C92 94 4 94 15 49Z" fill="#ffb85c"/>
+        <path fill="#ffdfba" stroke="none" d="M21 39 20 26 31 33ZM75 39 76 26 65 33Z"/>
+        <path fill="#fff6e7" stroke="none" d="M21 65Q24 52 35 54Q48 58 61 54Q72 52 75 65C68 80 28 80 21 65"/>
+        <path d="M40 32 42 38M48 31V39M56 32 54 38" stroke="#d17a36"/>
+        <path d="M27 51Q32 44 37 51M59 51Q64 44 69 51M46 56H50L48 58Z M48 58Q45 65 40 61 M48 58Q51 65 56 61" fill="none"/>
+        <path d="M24 58 11 56M24 63 13 66M72 58 85 56M72 63 83 66" stroke-width="2"/>
+      </g>
+    </svg>
+    <div><h1>老吴的猫</h1><small>Windows 桌宠 · 下载与更新</small></div>
+  </header>
+  <section aria-live="polite"><strong id="state">猫咪来信</strong><p id="detail">打开桌宠小窗，进入「设置 → 版本与公告」即可查看最新消息。</p></section>
+  <p>陪你打字的 17 款猫咪，能搭配 108 件装饰。集齐 3 份同等级的重复猫咪皮肤，还能随机合出高一档的猫咪。</p>
+  <p style="margin-top:12px">还在使用 8.0.0 或 8.0.1？先用下方安装包升级一次。已经攒下的抽奖券、收藏和打字记录都会保留。</p>
+  <a class="get" id="download" href="https://github.com/HSZ369/LaoWuCat-Updates/releases/latest">前往 GitHub 下载最新版</a>
+  <p id="meta">Windows 10 / 11　·　单个 EXE 安装包</p>
+  <footer>
+    桌宠运行时自动累计按键次数，退出即停止。次数仅保存在本机，不保存按键内容，也不上传打字记录。首次安装默认勾选开机自启，可取消。<br>
+    安装包未做 Windows 发布者代码签名。<a href="https://github.com/HSZ369/LaoWuCat-Updates/releases">查看发布记录</a>
+    <details id="checksum" hidden><summary>查看安装包 SHA-256 校验值</summary><code id="digest"></code></details>
+  </footer>
+</main>
+<script>
+(async function () {
+  const element = id => document.getElementById(id);
+  const bytes = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+  try {
+    const r = await fetch('./feed.json', {credentials:'omit',cache:'no-cache',redirect:'error'});
+    if (!r.ok) throw Error();
+    const text = await r.text();
+    if (text.length > 65536) throw Error();
+    const envelope = JSON.parse(text);
+    const body = bytes(envelope.Payload);
+    const key = await crypto.subtle.importKey('jwk',
+      {kty:'RSA',e:'AQAB',n:'4bKJYYNEWdBBvc7foFOVvZbQXzHPHm_acB6J2vYGNU7b2TcSQY84EStpIOkovTOEi_5Jlkt6LeiKlTM6tYYaqFSdrbS7o9kTYoZ1-wnaFqKh72F216qdGqPmA_-_56tIMP-2Lmkm0uVwCMh2UzAu_iRHrWq_33ZZ_vkvzSuslJDSht0Mx9YSpTKJNDoHP9J4vFczqIO7RQs6JEfjabxzNbdDjSX09c_NljtwvikhP65KLWh6Csjyl3zcmhlV47MXGEYLXMfOTo6OZoIXs5lrDK1Y6OBe_C6njsojXtcMYjh6JPo1UEb2g5FRERdPGJVekpVtSHrmVy_GqVRgImsR9sSV45qCJd24-SjBqNsMF6zAS3TF8Np6H1cqK8b3U99Rf3d3V8SjztwM2R8XT5wH0W_Gomp6eU8BIZcHL7El8CJbnk3lHf10FSwUoP14UWNRuHLZWmXHiHNzuoVSVSdkUJCXE1ftBfg3xgtNYXB2BhDcwnCGP2rmp3OYxhgqfMX5'},
+      {name:'RSASSA-PKCS1-v1_5',hash:'SHA-256'},false,['verify']);
+    if (!await crypto.subtle.verify('RSASSA-PKCS1-v1_5',key,bytes(envelope.Signature),body)) throw Error();
+    const m = JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(body));
+    if (m.Kind !== 'LaoWuCat.feed.v1' || m.Url !== 'https://hsz369.github.io/LaoWuCat-Updates/feed.json') throw Error();
+    if (m.NoticeTitle && m.NoticeBody) {
+      element('state').textContent = m.NoticeTitle;
+      element('detail').textContent = m.NoticeBody;
+    }
+    if (!/^\d{1,5}\.\d{1,5}\.\d{1,5}$/.test(m.Version) || !/^[A-F0-9]{64}$/.test(m.Sha256) ||
+        !Number.isSafeInteger(m.Size) || m.Size < 1 || m.Size > 536870912) return;
+    const file = 'LaoWuCat-Setup-' + m.Version + '.exe';
+    element('download').href = 'https://github.com/HSZ369/LaoWuCat-Updates/releases/download/v' + m.Version + '/' + file;
+    element('download').textContent = '下载 Windows 版　v' + m.Version;
+    element('meta').textContent = 'Windows 10 / 11　·　' + (m.Size / 1048576).toFixed(1) + ' MiB　·　EXE';
+    element('checksum').hidden = false;
+    element('digest').textContent = m.Sha256;
+  } catch (_) {
+    element('detail').textContent = '暂时无法验证最新来信。你可以前往 GitHub 的发行页查看版本说明和安装包。';
+  }
+})();
+</script>
+</html>
