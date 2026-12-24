@@ -1,23 +1,27 @@
 # 老吴的猫 · 下载与更新
 
-[下载 Windows 安装包](https://github.com/HSZ369/LaoWuCat-Updates/releases/download/v8.0.6/LaoWuCat-Setup-8.0.6.exe) · [更新站](https://hsz369.github.io/LaoWuCat-Updates/) · [开源项目](https://github.com/HSZ369/LaoWuCat)
+[下载 Windows 安装包](https://github.com/HSZ369/LaoWuCat-Updates/releases/download/v8.1.0/LaoWuCat-Setup-8.1.0.exe) · [更新站](https://hsz369.github.io/LaoWuCat-Updates/) · [开源项目](https://github.com/HSZ369/LaoWuCat)
 
 这里分发官方安装包、版本提醒和小型更新文件。安装只需要一个 EXE。用户无需手动下载 `feed.json` 或 `update.lwdelta`。
 
-## 8.0.6 新皮肤
+## 8.1.0 局域网对战 · 抢鱼干
 
-新增 12 款猫咪，共 42 款。打开「衣橱 → 新皮肤」预览自然伙伴、甜点工坊和东方绮梦。每 1,000 次按键获得一张抽奖券，同款可以累计，三份同等级重复皮肤可随机融合出高一档猫咪。
+两台电脑都升级后，在允许设备互连的同一私网网段打开「对战」。房主创建房间，好友粘贴一次性邀请码。双方确认后同时选招，先拿 3 条鱼干获胜。邀请码含房主的内网地址，请只发给可信好友，并遵守所在单位的网络规定。
+
+不同猫咪的收藏和累计按键各加最多 450 点战力。重复皮肤、装饰和战绩不加分。战力差最多影响 8 个百分点，招式克制影响 25 个百分点。对战不传按键记录，不消耗皮肤和抽奖券。
 
 ## 更新桌宠
 
-在小窗右上角点铃铛，选择「检查更新」和「立即更新」。8.0.5 起，桌宠会自动切换更新地址，本次从 8.0.5 升级时可复用原图集，优先下载约 7.64 MB 的增量文件。校验通过后会保留存档并重启桌宠。8.0.4 及更早版本如果无法下载，先用新版单文件安装包覆盖升级一次。
+点小窗铃铛，选择「检查更新」和「立即更新」。从 8.0.5 或 8.0.6 升级通常只需下载约 7.67 MB 的增量文件。旧版下载失败时，直接运行新版单文件安装包覆盖升级，保留存档。
 
-## 8.0.6 对应源码
+从 8.1.0 起，同一次下载中断时会尝试断点续传，并在失败时提示具体原因。已收到更新提醒也可点「从文件更新」，导入同版本官方安装包。
 
-- [源码与构建说明](https://github.com/HSZ369/LaoWuCat/tree/bed2fdc1263ced500408264c7754755816d52578)
-- [直接下载 8.0.6 源码 ZIP](https://github.com/HSZ369/LaoWuCat/archive/bed2fdc1263ced500408264c7754755816d52578.zip)
-- [程序代码许可证 GPLv3](https://github.com/HSZ369/LaoWuCat/blob/bed2fdc1263ced500408264c7754755816d52578/LICENSE) · [图像素材单独授权](https://github.com/HSZ369/LaoWuCat/blob/bed2fdc1263ced500408264c7754755816d52578/assets/README.md)
+## 8.1.0 对应源码
+
+- [源码与构建说明](https://github.com/HSZ369/LaoWuCat/tree/2b59b4b59b74ebd6c6bfbe1ea66e4d35ac79e29f)
+- [直接下载 8.1.0 源码 ZIP](https://github.com/HSZ369/LaoWuCat/archive/2b59b4b59b74ebd6c6bfbe1ea66e4d35ac79e29f.zip)
+- [程序代码许可证 GPLv3](https://github.com/HSZ369/LaoWuCat/blob/2b59b4b59b74ebd6c6bfbe1ea66e4d35ac79e29f/LICENSE) · [图像素材单独授权](https://github.com/HSZ369/LaoWuCat/blob/2b59b4b59b74ebd6c6bfbe1ea66e4d35ac79e29f/assets/README.md)
 
 请使用上面的源码链接。此更新仓库发行页自动附带的 Source code 压缩包仅包含更新站文件。
 
-8.0.6 官方安装包 SHA-256 为 `970901E1B519E311386F6FDC807C428BC9CA52007C0541A559CD9A85E2B76881`。
+8.1.0 官方安装包 SHA-256 为 `3F4F9AC9BCDEAB5C4D8717BC6AB63792041A597F6E93627AA9A95047F23003A4`。
