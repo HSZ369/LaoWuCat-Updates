@@ -1,16 +1,20 @@
 # 老吴的猫 · 下载与更新
 
-[下载 Windows 安装包 8.4.0](https://github.com/HSZ369/LaoWuCat-Updates/releases/download/v8.4.0/LaoWuCat-Setup-8.4.0.exe) · [更新站](https://hsz369.github.io/LaoWuCat-Updates/) · [客户端开源项目](https://github.com/HSZ369/LaoWuCat)
+[下载 Windows 安装包 8.4.1](https://github.com/HSZ369/LaoWuCat-Updates/releases/download/v8.4.1/LaoWuCat-Setup-8.4.1.exe) · [更新站](https://hsz369.github.io/LaoWuCat-Updates/) · [客户端开源项目](https://github.com/HSZ369/LaoWuCat)
 
-**建议所有玩家更新到 8.4.0，联机棋牌需要好友也升级。**
+**建议所有玩家更新到 8.4.1，点击底栏正中的金色「棋牌」即可开桌。**
 
-已安装的用户可以点桌宠小窗铃铛，选择「检查更新」和「立即更新」。首次安装请下载上方的 `LaoWuCat-Setup-8.4.0.exe`，双击即可选择目录。覆盖升级保留存档和原有的开机自启设置。
+已安装的用户可以点桌宠小窗铃铛，选择「检查更新」和「立即更新」。首次安装请下载上方的 `LaoWuCat-Setup-8.4.1.exe`，双击即可选择目录。覆盖升级保留存档和原有的开机自启设置。
+
+## 8.4.1 底栏一键开桌
+
+点客户端底栏正中的金色「棋牌」，即可打开右下角牌桌。牌桌已经打开或最小化时，再点一次就能回到原局。切换到衣橱、对战或好友消息时也能使用。保留首页、对战页、桌宠右键和托盘的原有入口。8.4.0 和 8.4.1 可以一起玩。
 
 ## 8.4.0 棋牌小窗
 
 首页、对战页、桌宠右键菜单和托盘都有「棋牌小窗」。窗口默认贴在屏幕右下角，可拖动标题栏、缩小或最小化。
 
-1. 选玩法、人数和底注。点「和 AI 玩」即可单机开局。想和朋友玩，双方都要升级到 8.4.0 并在同一可信局域网上线。
+1. 选玩法、人数和底注。点「和 AI 玩」即可单机开局。想和朋友玩，双方都要升级到 8.4.0 或更高版本，并在同一可信局域网上线。
 2. 点「创建好友桌」后逐个邀请好友。对方在弹窗里能看到玩法、底注与入场费。同意入座后，还需确认金额并点「我准备好了」。房主点「开始游戏」，空位由 AI 补齐。
 3. 每人每次行动有 30 秒，超时由 AI 代行一次。点「记录」看牌局详情。每局结束后重新准备，房主也可以回房间调整人数。
 
@@ -27,17 +31,17 @@
 
 ## 更新提醒
 
-开启自动检查和通知后，8.4.0 客户端发现更高版本会弹出建议更新提醒。尚未更新时每 15 分钟可再次提醒，点「稍后提醒」会从点击时重新计时。对战、牌桌、好友邀请和榜单弹窗期间会顺延。已是最新版时停止。8.2.0 至 8.3.3 仍按各自原有间隔显示本次升级提示，较早版本沿用铃铛或托盘通知。
+开启自动检查和通知后，从 8.4.0 起，客户端发现更高版本会弹出建议更新提醒。尚未更新时每 15 分钟可再次提醒，点「稍后提醒」会从点击时重新计时。对战、牌桌、好友邀请和榜单弹窗期间会顺延。已是最新版时停止。8.2.0 至 8.3.3 仍按各自原有间隔显示本次升级提示，较早版本沿用铃铛或托盘通知。
 
 ## 安装包校验与源码
 
-- 完整安装包为 80,453,632 字节，支持增量的旧客户端通常只需下载 6,933,636 字节。
-- 完整包 SHA-256 为 `815D0BA68443EB9056107A1A8267AAFD965AEC1C94995997C5EB8839C20AD657`。
-- [8.4.0 对应源码与编译方法](https://github.com/HSZ369/LaoWuCat/tree/3d5b3ab91eab36505d224f6fd9766ca8ce8fdc1d) · [直接下载源码 ZIP](https://github.com/HSZ369/LaoWuCat/archive/3d5b3ab91eab36505d224f6fd9766ca8ce8fdc1d.zip)
-- 代码遵循 GPLv3。[猫咪图片和图标单独授权](https://github.com/HSZ369/LaoWuCat/blob/3d5b3ab91eab36505d224f6fd9766ca8ce8fdc1d/assets/README.md)，仅供本项目使用。
+- 完整安装包为 80,454,656 字节，支持增量的旧客户端通常只需下载 6,933,972 字节。
+- 完整包 SHA-256 为 `22602B201B1FA1C27E6058780307001487D0D6C0BF9C2708A16BE4092FC00968`。
+- [8.4.1 对应源码与编译方法](https://github.com/HSZ369/LaoWuCat/tree/94cc42543c9ff4de3cd36314f4572d3a176524d5) · [直接下载源码 ZIP](https://github.com/HSZ369/LaoWuCat/archive/94cc42543c9ff4de3cd36314f4572d3a176524d5.zip)
+- 代码遵循 GPLv3。[猫咪图片和图标单独授权](https://github.com/HSZ369/LaoWuCat/blob/94cc42543c9ff4de3cd36314f4572d3a176524d5/assets/README.md)，仅供本项目使用。
 
 更新仓库发行页自动附带的 Source code 压缩包只包含更新站文件。请使用上方源码链接获取客户端工程。
 
 ## 之前的版本
 
-[8.3.3 猫咪与穿搭上新](https://github.com/HSZ369/LaoWuCat-Updates/releases/tag/v8.3.3) · [8.3.2 联机修复与补偿](https://github.com/HSZ369/LaoWuCat-Updates/releases/tag/v8.3.2) · [所有发行记录](https://github.com/HSZ369/LaoWuCat-Updates/releases)
+[8.4.0 棋牌小窗上线](https://github.com/HSZ369/LaoWuCat-Updates/releases/tag/v8.4.0) · [8.3.3 猫咪与穿搭上新](https://github.com/HSZ369/LaoWuCat-Updates/releases/tag/v8.3.3) · [8.3.2 联机修复与补偿](https://github.com/HSZ369/LaoWuCat-Updates/releases/tag/v8.3.2) · [所有发行记录](https://github.com/HSZ369/LaoWuCat-Updates/releases)
