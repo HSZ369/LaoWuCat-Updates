@@ -12,6 +12,7 @@ main{min-width:0;max-width:555px;width:100%;padding:clamp(22px,6vw,46px);border:
 header{display:flex;align-items:center;gap:18px}svg{width:84px;max-width:26%;height:auto}h1,p{margin:0}h1{font-size:clamp(25px,6vw,32px);line-height:1.25}small{color:#835942;font-size:14px}
 section{margin:28px 0 22px;padding:18px 20px;background:#fff2dc;border-radius:17px}section[data-ok]{background:#edf6e9;color:#2b5e45}section p{font-size:14px;margin-top:4px}footer{font-size:13px;color:#795f4f;margin-top:18px}a{color:inherit;text-underline-offset:4px}
 .get{display:block;text-decoration:none;background:#15493f;color:#fff;text-align:center;font-weight:700;border-radius:14px;padding:13px 4px;margin:19px 0 9px}.get:hover,.get:focus-visible{background:#176554}.get:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #ed923e;outline-offset:3px}#meta{font-size:13px;text-align:center;color:#715846}summary{cursor:pointer}code{overflow-wrap:anywhere;font:12px/1.5 Consolas,monospace}#detail{white-space:pre-line;overflow-wrap:anywhere}#state{overflow-wrap:anywhere}details{margin-top:6px}footer{border-top:1px solid #f3ddbf;padding-top:15px} @media(max-width:460px){body{padding:12px;font-size:14px}main{padding:22px}section{margin:20px 0 17px;padding:13px 15px}}
+.tile-banner{display:flex;align-items:center;gap:5px;margin:22px 0 16px;background:#16493f;color:#fff9e9;border-radius:15px;padding:15px 16px}.tile-banner span{display:grid;align-content:center;justify-items:center;flex:none;width:30px;height:41px;line-height:1;background:#fffcf2;border-radius:4px;color:#183b43;font:bold 15px/1.06 KaiTi,serif;box-shadow:0 3px #c1aa81,0 5px #0c3229}.tile-banner em{font-style:normal;color:#b02732;font-size:17px}.tile-banner span:nth-child(4){font-size:26px;color:#b92532;transform:rotate(6deg)}.tile-banner strong{font-size:18px;letter-spacing:.04em;margin-left:12px}.more{margin-top:20px;border-block:1px solid #f3ddbf;padding:12px 0}.more summary{font-weight:700;color:#194c40}b{color:#15493f}@media(max-width:390px){.tile-banner{padding:12px 9px}.tile-banner strong{font-size:14px;letter-spacing:0;margin-left:4px}.tile-banner span{width:24px;height:36px}.tile-banner span:nth-child(4){font-size:22px}}
 </style>
 <main>
   <header>
@@ -29,23 +30,31 @@ section{margin:28px 0 22px;padding:18px 20px;background:#fff2dc;border-radius:17
     <div><h1>老吴的猫</h1><small>Windows 桌宠 · 下载与更新</small></div>
   </header>
   <section aria-live="polite"><strong id="state">猫咪来信</strong><p id="detail">打开桌宠小窗，进入「设置 → 版本与公告」即可查看最新消息。</p></section>
-  <p><b>8.5.1 · 六人德州</b>　点「棋牌 → 德州扑克」选择 2 至 6 人。同网段好友接受邀请并准备后由房主发牌，空位用 AI 补齐。5 至 6 人桌需要所有人更新到 8.5.0 或更高版本。</p>
-  <p style="margin-top:12px"><b>看懂输赢</b>　摊牌时对照双方最佳五张。金线标出底牌，同牌型用红框指出决定胜负的那张牌。点分池明细可以逐池查看牌型与金额。新桌随机选先手，续局轮换。</p>
-  <p style="margin-top:12px"><b>消消乐 · 猫咪花园</b>　底栏直接进入六章 72 关，另有每日挑战。每关至少拿到一星后，开启不限步数的无限模式。主线、每日挑战和无限模式各自保存。</p>
-  <p style="margin-top:12px"><b>老虎机与赛马</b>　在「棋牌」里免费练习，也可选 100 至 500 万币计币。老虎机有 5、10、20 线。赛马可选冠军、前二和双马，确认前可查命中率与返还。两种游戏都能复盘。</p>
-  <p style="margin-top:12px"><b>游戏币</b>　保留原有余额。旧存档升级 8.5.1 自动获赠 300 万棋牌币，每份存档一次，在「棋牌 → 明细」查看。每敲键一次赚 20 币。四种好友桌计币时每局另收入场费半个底注，友谊局免费。游戏币不可充值、转让或提现。</p>
+  <a class="get" id="download" href="https://github.com/HSZ369/LaoWuCat-Updates/releases/latest">前往 GitHub 下载最新版</a>
+  <p id="meta">Windows 10 / 11　·　单个 EXE 安装包</p>
+
+  <div class="tile-banner" aria-hidden="true"><span>二<em>萬</em></span><span>五<em>萬</em></span><span>八<em>萬</em></span><span>中</span><strong>四人麻将开桌啦</strong></div>
+  <p><b>棋牌 → 麻将</b>　打开小窗底部「棋牌」，选「麻将」后再选玩法。邀请同网段已升级的好友，空位由 AI 补齐。一个人也能开局，可暂停或加速。</p>
+  <p style="margin-top:12px"><b>长沙麻将</b>　108 张牌，平胡用二、五、八作将。能吃碰杠补，支持起手亮牌、扎两鸟、海底和一炮多响。</p>
+  <p style="margin-top:12px"><b>红中麻将</b>　112 张牌，红中作百搭。可碰杠、不可吃，支持七对、四红中、自摸和抢加杠胡。普通弃牌不接胡。</p>
+  <p style="margin-top:12px"><b>看牌与复盘</b>　新摸的牌单放在最右。点牌选中，再点一次确认。点座位放大看各家牌河与副露。听牌可查未见张数上限，结算后可核对胡牌组合、鸟牌和每笔收付，逐步回放本局。</p>
+  <p style="margin-top:12px"><b>同桌气泡</b>　斗地主、21 点、德州扑克、斗牛和两种麻将均支持。全桌升级至 8.6.0 后，在牌桌下方打字按回车，座位旁就会弹出气泡。可发快捷语、收起气泡或查看最近 40 条。消息全桌可见，只保存在内存，换人或离桌时清空。</p>
+  <p style="margin-top:12px"><b>游戏币</b>　原有余额和进度保留。友谊局免费。麻将计币局的个人净输赢上限为 40 个底注，每人另付半个底注入场费。每敲键一次仍赚 20 币。游戏币不可充值、转让或提现。</p>
+  <details class="more"><summary>更多玩法与局域网功能</summary>
+  <p style="margin-top:12px"><b>德州扑克</b>　2 至 6 人。摊牌时对照双方最佳五张，金线标出底牌，红框标出同牌型决胜牌。点分池明细查看主池、边池与平分结果。</p>
+  <p style="margin-top:12px"><b>消消乐 · 猫咪花园</b>　六章 72 关，可参加每日挑战，每关至少拿到一星后开启无限模式。主线、每日和无限模式各自保存。</p>
+  <p style="margin-top:12px"><b>老虎机与赛马</b>　在「棋牌」里免费练习，也可选 100 至 500 万币计币。两种游戏都能复盘。</p>
   <p style="margin-top:12px"><b>好友私聊</b>　双方使用 8.3.0 或更新版本，在「对战」取名并上线。点好友旁的「发消息」就能私聊。小窗收进托盘也能收到弹窗，点「回复」打开会话。</p>
   <p style="margin-top:12px">弹窗默认隐藏正文，可在消息设置中开启预览或关闭弹窗。小窗顶部的聊天图标会显示未读数。每个会话保留最近 100 条，退出桌宠后清空。</p>
   <p style="margin-top:12px"><b>桌面约战</b>　点好友旁的「邀请」，对方同意后两只猫就会自动开打。也可以右键猫咪选择「AI 对练」。</p>
 <p style="margin-top:12px"><b>猜拳对战</b>　双方使用 8.3.1 或更新版本时，在「对战」里选择「猜拳对战」就能邀请好友，或自己和 AI 练习。每轮有 5 秒出拳，没选由 AI 代出。平局不加分，先拿 3 分获胜，最多 15 轮，战力不影响猜拳。</p>
   <p style="margin-top:12px"><b>局域网敲键榜</b>　日榜、周榜和总榜每隔几秒更新。上线后，桌宠会在每天 09:30、12:00、18:25 弹出榜单，隐藏到托盘也能看。可在排行榜页关闭提醒。</p>
   <p style="margin-top:12px"><b>衣橱与扭蛋</b>　67 款猫咪，540 件装饰，90 套主题搭配。每敲击 100 次可抽一次。熔炉可将三份同等级重复猫咪皮肤合成随机高一档皮肤。</p>
+  </details>
   <p style="margin-top:12px">请全部玩家在本局结束后更新。点小窗铃铛，选择「检查更新」和「立即更新」。8.4.2 起，收到官方签名的必更通知后，客户端会在本局结束时要求更新或退出。旧版沿用各自的提醒方式。网络不可用时，可直接运行完整安装包覆盖安装。</p>
-  <a class="get" id="download" href="https://github.com/HSZ369/LaoWuCat-Updates/releases/latest">前往 GitHub 下载最新版</a>
-  <p id="meta">Windows 10 / 11　·　单个 EXE 安装包</p>
   <footer>
     桌宠运行时自动累计按键次数，退出即停止。不保存按键内容。只有选择局域网上线后，才会在同网段共享昵称、猫咪、战力、忙闲及日、周、累计敲键次数。首次安装默认勾选开机自启，可取消。<br>
-    仅在可信、允许互连的局域网上线。名片、榜单和约战信息在同网段明文传输，私聊正文和送达回执单独加密。昵称未认证，可在「对战」页下线。<br>
+    仅在可信、允许互连的局域网上线。名片、榜单和约战信息在同网段明文传输，私聊正文和送达回执单独加密。同桌消息经房主转发，麻将结算后会公开四家手牌供核对。昵称未认证，可在「对战」页下线。<br>
     安装包未做 Windows 发布者代码签名。<a href="https://github.com/HSZ369/LaoWuCat-Updates/releases">查看发布记录</a> · <a href="https://github.com/HSZ369/LaoWuCat">开源代码 GPLv3</a>
     <details id="checksum" hidden><summary>查看安装包 SHA-256 校验值</summary><code id="digest"></code></details>
   </footer>
