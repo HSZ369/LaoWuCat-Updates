@@ -13,6 +13,7 @@ header{display:flex;align-items:center;gap:18px}svg{width:84px;max-width:26%;hei
 section{margin:28px 0 22px;padding:18px 20px;background:#fff2dc;border-radius:17px}section[data-ok]{background:#edf6e9;color:#2b5e45}section p{font-size:14px;margin-top:4px}footer{font-size:13px;color:#795f4f;margin-top:18px}a{color:inherit;text-underline-offset:4px}
 .get{display:block;text-decoration:none;background:#15493f;color:#fff;text-align:center;font-weight:700;border-radius:14px;padding:13px 4px;margin:19px 0 9px}.get:hover,.get:focus-visible{background:#176554}.get:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #ed923e;outline-offset:3px}#meta{font-size:13px;text-align:center;color:#715846}summary{cursor:pointer}code{overflow-wrap:anywhere;font:12px/1.5 Consolas,monospace}#detail{white-space:pre-line;overflow-wrap:anywhere}#state{overflow-wrap:anywhere}details{margin-top:6px}footer{border-top:1px solid #f3ddbf;padding-top:15px} @media(max-width:460px){body{padding:12px;font-size:14px}main{padding:22px}section{margin:20px 0 17px;padding:13px 15px}}
 .tile-banner{display:flex;align-items:center;gap:5px;margin:22px 0 16px;background:#16493f;color:#fff9e9;border-radius:15px;padding:15px 16px}.tile-banner span{display:grid;align-content:center;justify-items:center;flex:none;width:30px;height:41px;line-height:1;background:#fffcf2;border-radius:4px;color:#183b43;font:bold 15px/1.06 KaiTi,serif;box-shadow:0 3px #c1aa81,0 5px #0c3229}.tile-banner em{font-style:normal;color:#b02732;font-size:17px}.tile-banner span:nth-child(4){font-size:26px;color:#b92532;transform:rotate(6deg)}.tile-banner strong{font-size:18px;letter-spacing:.04em;margin-left:12px}.more{margin-top:20px;border-block:1px solid #f3ddbf;padding:12px 0}.more summary{font-weight:700;color:#194c40}b{color:#15493f}@media(max-width:390px){.tile-banner{padding:12px 9px}.tile-banner strong{font-size:14px;letter-spacing:0;margin-left:4px}.tile-banner span{width:24px;height:36px}.tile-banner span:nth-child(4){font-size:22px}}
+.tile-banner span,.tile-banner span:nth-child(4){font:700 17px/1.02 system-ui,sans-serif}.tile-banner span:nth-child(4){color:white;background:#a84a11;box-shadow:0 2px #f4be55;transform:rotate(7deg)}.tile-banner span:nth-child(4) em{font:700 12px/1.25 "Microsoft YaHei",sans-serif;color:#fff8d0}.tile-banner strong{line-height:1.4}.tile-banner span:nth-child(1){transform:rotate(-6deg)}@media(max-width:360px){.tile-banner{gap:3px}.tile-banner strong{font-size:13px}.tile-banner span{width:23px}}
 </style>
 <main>
   <header>
@@ -33,14 +34,21 @@ section{margin:28px 0 22px;padding:18px 20px;background:#fff2dc;border-radius:17
   <a class="get" id="download" href="https://github.com/HSZ369/LaoWuCat-Updates/releases/latest">前往 GitHub 下载最新版</a>
   <p id="meta">Windows 10 / 11　·　单个 EXE 安装包</p>
 
-  <div class="tile-banner" aria-hidden="true"><span>二<em>萬</em></span><span>五<em>萬</em></span><span>八<em>萬</em></span><span>中</span><strong>四人麻将开桌啦</strong></div>
+  <div class="tile-banner" aria-hidden="true"><span>8<em>♥</em></span><span>8<em>♦</em></span><span>8<em style="color:#174437">♣</em></span><span>7<em>癞</em></span><strong>癞子斗地主</strong></div>
+  <p><b>棋牌 → 斗地主</b>　先选经典、单癞子或天地癞子，再选普通场或不封倍场。新规则联机时，请同桌好友一起升级到 8.7.0。人数不足可由电脑玩家补位。</p>
+  <p style="margin-top:12px"><b>一手牌，两种打法</b>　假设 7 是癞子。选中上面四张牌，可以打出三带一，也可以把 7 当 8，打出软炸。出牌前能看到变牌后的点数和本手倍数。</p>
+  <p style="margin-top:12px"><b>单癞子与天地癞子</b>　单癞子在定地主后亮出。天地场在叫分前亮出天癞，定地主后再亮另一种地癞。同点的四张都是癞子，大小王除外。</p>
+  <p style="margin-top:12px"><b>不封倍场</b>　只在斗地主开放，底注照旧。炸弹、春天和反春天继续翻倍。每局先确认带入，每份实付取理论值、地主带入的一半向下取整、两名农民各自带入额中的最小值。个人最多支出带入额和半个底注入场费。普通场仍为 12 倍封顶，友谊局免费。</p>
+  <p style="margin-top:12px"><b>六种牌桌的 AI</b>　斗地主记牌、规划最后九张。德州计算胜率和跟注成本，21 点比较四种操作的预期收益，斗牛预留赔付空间。麻将会考虑进张、杠分与能胡的剩余张数。</p>
+  <p style="margin-top:12px">存档、余额和已收集的猫咪都保留。游戏币只用于游戏，不能充值、转让或提现。</p>
+  <details class="more"><summary>更多玩法与局域网功能</summary>
   <p><b>棋牌 → 麻将</b>　打开小窗底部「棋牌」，选「麻将」后再选玩法。邀请同网段已升级的好友，空位由 AI 补齐。一个人也能开局，可暂停或加速。</p>
   <p style="margin-top:12px"><b>长沙麻将</b>　108 张牌，平胡用二、五、八作将。能吃碰杠补，支持起手亮牌、扎两鸟、海底和一炮多响。</p>
   <p style="margin-top:12px"><b>红中麻将</b>　112 张牌，红中作百搭。可碰杠、不可吃，支持七对、四红中、自摸和抢加杠胡。普通弃牌不接胡。</p>
   <p style="margin-top:12px"><b>看牌与复盘</b>　新摸的牌单放在最右。点牌选中，再点一次确认。点座位放大看各家牌河与副露。听牌可查未见张数上限，结算后可核对胡牌组合、鸟牌和每笔收付，逐步回放本局。</p>
   <p style="margin-top:12px"><b>同桌气泡</b>　斗地主、21 点、德州扑克、斗牛和两种麻将均支持。全桌升级至 8.6.0 后，在牌桌下方打字按回车，座位旁就会弹出气泡。可发快捷语、收起气泡或查看最近 40 条。消息全桌可见，只保存在内存，换人或离桌时清空。</p>
   <p style="margin-top:12px"><b>游戏币</b>　原有余额和进度保留。友谊局免费。麻将计币局的个人净输赢上限为 40 个底注，每人另付半个底注入场费。每敲键一次仍赚 20 币。游戏币不可充值、转让或提现。</p>
-  <details class="more"><summary>更多玩法与局域网功能</summary>
+
   <p style="margin-top:12px"><b>德州扑克</b>　2 至 6 人。摊牌时对照双方最佳五张，金线标出底牌，红框标出同牌型决胜牌。点分池明细查看主池、边池与平分结果。</p>
   <p style="margin-top:12px"><b>消消乐 · 猫咪花园</b>　六章 72 关，可参加每日挑战，每关至少拿到一星后开启无限模式。主线、每日和无限模式各自保存。</p>
   <p style="margin-top:12px"><b>老虎机与赛马</b>　在「棋牌」里免费练习，也可选 100 至 500 万币计币。两种游戏都能复盘。</p>
